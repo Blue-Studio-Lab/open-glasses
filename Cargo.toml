@@ -1,0 +1,9 @@
+[workspace]
+resolver = "2"
+members = ["crates/og-core", "crates/og-engine", "crates/og-cli"]
+
+[workspace.package]
+edition = "2021"
+rust-version = "1.88"
+license = "Apache-2.0"
+repository = "https://github.com/Blue-Studio-Lab/open-glasses"

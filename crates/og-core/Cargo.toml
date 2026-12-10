@@ -1,0 +1,11 @@
+[package]
+name = "og-core"
+version = "0.1.0"
+description = "Portable core of Open Glasses: frame selection, token budgeting, context caching, model routing"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+serde_json = "1"

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use Open Glasses in research or a product, please cite it as below."
+title: "Open Glasses: low-cost vision for smart glasses, phones and robots with Claude"
+type: software
+authors:
+  - name: "Blue Studio Lab"
+repository-code: "https://github.com/Blue-Studio-Lab/open-glasses"
+license: Apache-2.0
+version: 0.1.0
+date-released: 2026-12-10
+keywords:
+  - smart-glasses
+  - computer-vision
+  - claude
+  - llm
+  - robotics
+  - rust

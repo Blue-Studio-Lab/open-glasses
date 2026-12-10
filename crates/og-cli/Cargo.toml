@@ -1,0 +1,24 @@
+[package]
+name = "og-cli"
+version = "0.1.0"
+description = "Open Glasses: `og ask` and `og serve` — low-cost vision API for glasses, phones, robots and apps"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[[bin]]
+name = "og"
+path = "src/main.rs"
+
+[dependencies]
+og-core = { path = "../og-core" }
+og-engine = { path = "../og-engine" }
+axum = "0.8"
+base64 = "0.22"
+clap = { version = "4", features = ["derive", "env"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "sync", "signal"] }
+tokio-stream = "0.1"
+tower-http = { version = "0.6", features = ["cors"] }
